@@ -1,0 +1,16 @@
+python -B -m unittest discover -s tests -v
+test_empty_and_zero_weight (test_metric.MetricTests.test_empty_and_zero_weight) ... ok
+test_merge_tree_and_self_merge (test_metric.MetricTests.test_merge_tree_and_self_merge) ... ok
+test_small_streams (test_metric.MetricTests.test_small_streams) ... ok
+test_snapshot_and_reset (test_metric.MetricTests.test_snapshot_and_reset) ... ok
+test_zero_ties_and_large_integers (test_metric.MetricTests.test_zero_ties_and_large_integers) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
+
+python demo.py
+Local: None None
+Combined: (12, 24)
+Source: None

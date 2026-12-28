@@ -49,8 +49,8 @@ answers. Do not use a participant who has seen it for a blind comparison.
 
 ## Recorded checks
 
-The reference and the author-context model attempt each earned 100/100 in
-the recorded local run. The starter earned 60 raw points and a blocking
+The reference and a [fresh-context model attempt](trial/README.md) each earned 100/100.
+The grader was withheld from the new solver. The starter earned 60 raw points and a blocking
 verdict. All three matched 104,976 ordered four-row inputs and 48 stateful
 histories. The performance differences below are specific to the recorded
 host and the repeated-score workload. Each measurement includes two reads.
@@ -59,7 +59,9 @@ host and the repeated-score workload. Each measurement includes two reads.
 | --- | ---: | ---: | ---: |
 | [Starter](evidence/starter.json) | 280.471 ms | 277.283 ms | 1.01× |
 | [Reference](evidence/reference.json) | 259.932 ms | 0.214 ms | 1,216.34× |
-| [Model attempt](evidence/trial.json) | 265.817 ms | 0.152 ms | 1,751.10× |
+| [Independent attempt](evidence/trial.json) | 249.788 ms | 0.147 ms | 1,701.55× |
+
+The preliminary [author-context control](author/README.md) is preserved separately.
 
 The [raw nanosecond samples](evidence/) determine these ratios before
 rounding. This measures the metric kernel on synthetic CPU inputs. It does

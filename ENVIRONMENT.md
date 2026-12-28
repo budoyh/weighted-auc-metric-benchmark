@@ -31,7 +31,8 @@ python verify.py --candidate scratch
 ```
 
 Use a new empty working directory for the model patch
-`trial/trial.patch`. If your checkout tools rewrite line endings, keep
+`trial/trial.patch`. Use `python verify.py --target author` to replay the
+earlier author-context control. If your checkout tools rewrite line endings, keep
 LF for patches and shell scripts. The packaged `--target` commands do not
 need Git. Each assembles an isolated temporary copy of the starter and
 overlays exactly the two submitted files. The grader expects a complete

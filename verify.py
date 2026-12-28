@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     which = cli.add_mutually_exclusive_group()
-    which.add_argument("--target", choices=["starter", "reference", "trial"],
+    which.add_argument("--target", choices=["starter", "reference", "trial", "author"],
                        default="reference")
     which.add_argument("--candidate", type=Path, help="complete app working tree")
     cli.add_argument("--case", choices=["cross_worker_tie"])
@@ -26,7 +26,7 @@ def main():
         else:
             shutil.copytree(ROOT / "environment" / "app", app)
             if args.target != "starter":
-                folder = ROOT / ("solution" if args.target == "reference" else "trial")
+                folder = ROOT / ("solution" if args.target == "reference" else args.target)
                 for name in ("metric.py", "tests/test_metric.py"):
                     shutil.copyfile(folder / name, app / name)
         cmd = [sys.executable, "-I", "-B", str(ROOT / "tests" / "grade.py"),

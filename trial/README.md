@@ -1,33 +1,45 @@
-# Scored model attempt
+# Held-out model trial
 
-**Model and setting.** GPT-6, through the Codex assistant in the authoring
-session. One author-context attempt, 28 December 2026. The same assistant
-had already designed the task and explored the score-grouping idea in a
-pilot. This is an actual generated implementation and test submission,
-not an independent blind evaluation. No model API credentials, hidden
-reasoning or private conversation are included. The model name describes
-the authoring runtime. There is no separate provider attestation.
+**Model** — GPT-6 family, Codex coding agent, fresh context, medium reasoning.
+**Date** — 28 December 2026. **Attempts** — one. **Verdict** — 100/100,
+no blocking criterion. The [original output patch](trial.patch) includes
+both the implementation and the tests. The [grade](../evidence/trial.json)
+contains the exact timing samples, verdicts and scoring breakdown.
 
-**Input.** [Trial request](prompt.md), [task](../instruction.md) and the
-[initial files](../environment/app/). The model supplied the two files
-below before the packaged reference implementation was written. They were
-run as submitted and retained without post-score tuning.
+## Protocol
 
-**Output.** [Implementation](metric.py), [public tests](tests/test_metric.py)
-and the [unified patch](trial.patch). This attempt scans scores downward
-and counts the higher positive mass against each negative bucket. It stores
-mutable pairs in negative, positive order and replaces the destination pair
-on merge. The reference scans upward with immutable positive, negative pairs.
+The evaluator created a new task directory containing only the
+[statement](../instruction.md) and the three [starter files](../environment/app/).
+A fresh solver agent was started without the authoring conversation.
+It was instructed to stay inside that directory, use no network or prior
+answers and consult no grading or reference code. Its [task prompt](prompt.md)
+contains no implementation guidance beyond the supplied statement.
+This was context and working-directory separation within the same local
+runtime. It was not a separate machine or an externally attested exam.
 
-**Evaluation.** Run at the repository root.
+The solver returned one two-file answer, then stopped. It did not receive
+the hidden grade, timings or mutations before submission. The evaluator
+compared the diff, confirmed that demo.py was unchanged, generated a patch,
+applied it to a new starter tree and checked the result against both returned
+files. The code was not corrected after generation. Git normalizes line
+endings to LF.
+
+The solver accumulated negative and positive weights in mutable pairs,
+iterated keys in ascending order and unpacked both totals before modifying
+a bucket during merge. Its five tests include an independent pair loop for
+1,728 length-three streams. See [metric.py](metric.py),
+[tests/test_metric.py](tests/test_metric.py) and the [public test replay](public-tests.txt).
+
+## Independent grading
 
 ```sh
 python verify.py --target trial --report trial-replay.json
 ```
 
-The original invocation used `--report evidence/trial.json`.
-[Captured stdout](console.txt) and the [JSON report](../evidence/trial.json)
-contain the same observations. The process exited 0.
+The recorded command used `--report evidence/trial.json`.
+[Console output](console.txt) and [report](../evidence/trial.json) agree.
+Exit status 0. The test suite passed on the solver and the control. Each
+of the four seeded defects triggered an assertion failure.
 
 | Criterion | Earned | Available |
 | --- | ---: | ---: |
@@ -40,8 +52,11 @@ contain the same observations. The process exited 0.
 | Conventions | 5 | 5 |
 | **Total** | **100** | **100** |
 
-No blocking criterion fired. The workload with 32 scores retained 32
-buckets through 64 updates. The four public tests passed on the submitted
-and control implementations and detected each of the four seeded defects.
-This single known-context result cannot establish general model success
-rates or independent task difficulty.
+The repeated-workload medians were 249.7881 ms for the pair loop and
+0.1468 ms for the solver. The last of 64 updates still had 32 buckets.
+The measurement applies only to this attempt and host.
+
+The earlier [author-context run](../author/README.md) is retained as a
+development control. It was not counted as a held-out attempt. The
+reference, the starter, the evaluation fixtures, the point rules and the
+blocking thresholds were unchanged for the fresh solver.

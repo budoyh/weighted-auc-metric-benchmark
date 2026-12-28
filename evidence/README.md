@@ -2,8 +2,8 @@
 
 These local reports were produced on 28 December 2026 with CPython 3.12.14
 on Windows. Each evaluated target has its own independently timed baseline
-using the unchanged [pair loop](../tests/baseline.py). The three runs were
-sequential. The data are synthetic. There is no network or accelerator in
+using the unchanged [pair loop](../tests/baseline.py). The runs were sequential. The model column below reports the fresh-context attempt.
+The [author-context control](author.json) is archived separately. The data are synthetic. There is no network or accelerator in
 the timed operation.
 
 ## Correctness
@@ -42,10 +42,10 @@ report and retain all seven samples, including outliers.
 
 | Workload | Rows | Distinct scores | Reference ms | Model ms | Expected output |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Small | 256 | 8 | 0.0257 | 0.0163 | (40699,75600) |
-| Repeated | 3,072 | 32 | 0.2137 | 0.1518 | (5450446,10692992) |
-| Wide | 3,072 | 3,066 | 1.4418 | 1.1717 | (5737170,11185650) |
-| Eight workers | 3,072 | 32 | 0.2434 | 0.2158 | (5450446,10692992) |
+| Small | 256 | 8 | 0.0257 | 0.0154 | (40699,75600) |
+| Repeated | 3,072 | 32 | 0.2137 | 0.1468 | (5450446,10692992) |
+| Wide | 3,072 | 3,066 | 1.4418 | 1.0752 | (5737170,11185650) |
+| Eight workers | 3,072 | 32 | 0.2434 | 0.2093 | (5450446,10692992) |
 
 ## Retained state
 
@@ -53,7 +53,7 @@ The storage pass repeats the entire 3,072-row batch 64 times. The grader
 inspects the live object after each update. Both optimized implementations
 kept exactly 32 buckets at every checkpoint. The starter retained 196,608
 row references. The largest estimated reachable instance sizes were 5,822
-bytes for the reference, 6,336 for the trial and 1,967,238 for the starter.
+bytes for the reference, 6,337 for the trial and 1,967,238 for the starter.
 The estimate traverses ordinary containers with identity deduplication.
 Repeated inputs reuse row objects. Values are neither peak process memory
 nor an estimate for streams containing only newly allocated objects.

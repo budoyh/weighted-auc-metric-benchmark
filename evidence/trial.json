@@ -83,42 +83,42 @@
           "failures": 0,
           "skipped": 0,
           "successful": true,
-          "tests": 4
+          "tests": 5
         },
         "consume_source": {
           "errors": 0,
           "failures": 2,
           "skipped": 0,
           "successful": false,
-          "tests": 4
+          "tests": 5
         },
         "correct": {
           "errors": 0,
           "failures": 0,
           "skipped": 0,
           "successful": true,
-          "tests": 4
+          "tests": 5
         },
         "full_tie": {
+          "errors": 0,
+          "failures": 4,
+          "skipped": 0,
+          "successful": false,
+          "tests": 5
+        },
+        "omit_zero": {
+          "errors": 0,
+          "failures": 4,
+          "skipped": 0,
+          "successful": false,
+          "tests": 5
+        },
+        "stale_reset": {
           "errors": 0,
           "failures": 2,
           "skipped": 0,
           "successful": false,
-          "tests": 4
-        },
-        "omit_zero": {
-          "errors": 0,
-          "failures": 1,
-          "skipped": 0,
-          "successful": false,
-          "tests": 4
-        },
-        "stale_reset": {
-          "errors": 0,
-          "failures": 1,
-          "skipped": 0,
-          "successful": false,
-          "tests": 4
+          "tests": 5
         }
       }
     },
@@ -126,8 +126,8 @@
       "repeated": {
         "distinct_scores": 32,
         "median_ns": {
-          "baseline": 265816600,
-          "candidate": 151800
+          "baseline": 249788100,
+          "candidate": 146800
         },
         "output": [
           5450446,
@@ -136,35 +136,35 @@
         "passed": true,
         "raw_ns": {
           "baseline": [
-            264718900,
-            272715700,
-            312158900,
-            265816600,
-            270324700,
-            258930200,
-            262709800
+            252299000,
+            252030200,
+            249788100,
+            251641100,
+            244338400,
+            249426100,
+            249498500
           ],
           "candidate": [
-            159900,
-            152500,
-            148300,
-            134700,
-            151800,
-            140400,
-            152700
+            152900,
+            146800,
+            157500,
+            139600,
+            142800,
+            296900,
+            138700
           ]
         },
         "reads": 2,
         "rows": 3072,
-        "speedup": 1751.0974967061923,
+        "speedup": 1701.5538147138964,
         "threshold": 5,
         "workers": 1
       },
       "sharded": {
         "distinct_scores": 32,
         "median_ns": {
-          "baseline": 259125500,
-          "candidate": 215800
+          "baseline": 248233700,
+          "candidate": 209300
         },
         "output": [
           5450446,
@@ -173,35 +173,35 @@
         "passed": true,
         "raw_ns": {
           "baseline": [
-            258507600,
-            261854400,
-            259094900,
-            280000800,
-            256460600,
-            269079900,
-            259125500
+            246348000,
+            253553400,
+            248163400,
+            254337000,
+            248233700,
+            245951600,
+            249377400
           ],
           "candidate": [
-            215800,
-            226100,
-            217800,
-            206200,
-            208500,
-            182200,
-            227700
+            209300,
+            191700,
+            212300,
+            193100,
+            234600,
+            211600,
+            185400
           ]
         },
         "reads": 2,
         "rows": 3072,
-        "speedup": 1200.7669138090826,
+        "speedup": 1186.0186335403728,
         "threshold": 3,
         "workers": 8
       },
       "small": {
         "distinct_scores": 8,
         "median_ns": {
-          "baseline": 1814900,
-          "candidate": 16300
+          "baseline": 1867900,
+          "candidate": 15400
         },
         "output": [
           40699,
@@ -210,35 +210,35 @@
         "passed": true,
         "raw_ns": {
           "baseline": [
-            1716400,
-            1734800,
-            1767700,
-            2252400,
-            1814900,
-            1822200,
-            1901800
+            1821500,
+            2089200,
+            1870000,
+            1867900,
+            1945100,
+            1838400,
+            1798100
           ],
           "candidate": [
-            15300,
-            13900,
-            25000,
-            18400,
-            20300,
-            15100,
-            16300
+            18700,
+            16100,
+            15400,
+            14800,
+            18000,
+            14500,
+            14700
           ]
         },
         "reads": 2,
         "rows": 256,
-        "speedup": 111.34355828220859,
+        "speedup": 121.29220779220779,
         "threshold": null,
         "workers": 1
       },
       "wide": {
         "distinct_scores": 3066,
         "median_ns": {
-          "baseline": 260169500,
-          "candidate": 1171700
+          "baseline": 237070100,
+          "candidate": 1075200
         },
         "output": [
           5737170,
@@ -247,27 +247,27 @@
         "passed": true,
         "raw_ns": {
           "baseline": [
-            274812400,
-            260169500,
-            253230700,
-            263105600,
-            257009000,
-            247268300,
-            288416300
+            234326000,
+            240720600,
+            235964500,
+            240296200,
+            237686700,
+            235851000,
+            237070100
           ],
           "candidate": [
-            2268500,
-            1848500,
-            1360600,
-            1171700,
-            1128800,
-            1151500,
-            1028900
+            1138200,
+            1060100,
+            1150100,
+            1075200,
+            1026600,
+            1007500,
+            1113200
           ]
         },
         "reads": 2,
         "rows": 3072,
-        "speedup": 222.04446530681915,
+        "speedup": 220.4893043154762,
         "threshold": 3,
         "workers": 1
       }
@@ -343,7 +343,7 @@
       "first_bad_update": null,
       "largest_row_list": 0,
       "passed": true,
-      "peak_retained_bytes_estimate": 6336,
+      "peak_retained_bytes_estimate": 6337,
       "rows_per_update": 3072,
       "updates": 64
     },
