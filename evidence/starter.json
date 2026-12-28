@@ -1,0 +1,368 @@
+{
+  "blocking": [
+    "repeated_below_5x"
+  ],
+  "case": "all",
+  "checks": {
+    "cross_worker_tie": {
+      "combined": [
+        12,
+        24
+      ],
+      "doubled": [
+        48,
+        96
+      ],
+      "local": [
+        null,
+        null
+      ]
+    },
+    "exact_edges": {
+      "outputs": [
+        null,
+        null,
+        [
+          21,
+          42
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          160,
+          176
+        ],
+        [
+          766247770432944429179173559997906065011129869808960185,
+          766247770432944429179173564330696202509960831955895088
+        ],
+        [
+          766247770432944429179173556903055966797679182561149540,
+          766247770432944429179173556903055966797679182561149540
+        ]
+      ]
+    },
+    "exhaustive": {
+      "ordered_cases": 104976,
+      "positive_tie_mass": 35808,
+      "undefined": 40176
+    },
+    "histories_and_trees": {
+      "operations": 1728,
+      "reads": 17280,
+      "seed": 77141
+    },
+    "independence": {
+      "distinct_source_probes": 6
+    },
+    "merge_trees": {
+      "expected": [
+        317235,
+        639360
+      ],
+      "partitions": [
+        1,
+        2,
+        3,
+        7,
+        16,
+        37
+      ]
+    },
+    "mutations": {
+      "clean": true,
+      "detected": [],
+      "runs": {
+        "candidate": {
+          "errors": 0,
+          "failures": 0,
+          "skipped": 0,
+          "successful": true,
+          "tests": 1
+        },
+        "consume_source": {
+          "errors": 0,
+          "failures": 0,
+          "skipped": 0,
+          "successful": true,
+          "tests": 1
+        },
+        "correct": {
+          "errors": 0,
+          "failures": 0,
+          "skipped": 0,
+          "successful": true,
+          "tests": 1
+        },
+        "full_tie": {
+          "errors": 0,
+          "failures": 0,
+          "skipped": 0,
+          "successful": true,
+          "tests": 1
+        },
+        "omit_zero": {
+          "errors": 0,
+          "failures": 0,
+          "skipped": 0,
+          "successful": true,
+          "tests": 1
+        },
+        "stale_reset": {
+          "errors": 0,
+          "failures": 0,
+          "skipped": 0,
+          "successful": true,
+          "tests": 1
+        }
+      }
+    },
+    "performance": {
+      "repeated": {
+        "distinct_scores": 32,
+        "median_ns": {
+          "baseline": 280470700,
+          "candidate": 277283100
+        },
+        "output": [
+          5450446,
+          10692992
+        ],
+        "passed": false,
+        "raw_ns": {
+          "baseline": [
+            348790700,
+            258476200,
+            266959000,
+            286774800,
+            257650800,
+            280470700,
+            301140200
+          ],
+          "candidate": [
+            287803500,
+            295745700,
+            265800500,
+            261664700,
+            289956900,
+            268616800,
+            277283100
+          ]
+        },
+        "reads": 2,
+        "rows": 3072,
+        "speedup": 1.0114958322378824,
+        "threshold": 5,
+        "workers": 1
+      },
+      "sharded": {
+        "distinct_scores": 32,
+        "median_ns": {
+          "baseline": 263067200,
+          "candidate": 264665800
+        },
+        "output": [
+          5450446,
+          10692992
+        ],
+        "passed": false,
+        "raw_ns": {
+          "baseline": [
+            262271900,
+            258146600,
+            260642100,
+            263067200,
+            270148500,
+            265675800,
+            263443700
+          ],
+          "candidate": [
+            264665800,
+            269391600,
+            266201500,
+            257376800,
+            259995400,
+            257246400,
+            265296100
+          ]
+        },
+        "reads": 2,
+        "rows": 3072,
+        "speedup": 0.9939599298435989,
+        "threshold": 3,
+        "workers": 8
+      },
+      "small": {
+        "distinct_scores": 8,
+        "median_ns": {
+          "baseline": 1794100,
+          "candidate": 1819600
+        },
+        "output": [
+          40699,
+          75600
+        ],
+        "passed": true,
+        "raw_ns": {
+          "baseline": [
+            1772500,
+            1655100,
+            1794100,
+            1877800,
+            2129200,
+            3199200,
+            1674900
+          ],
+          "candidate": [
+            1680400,
+            2081200,
+            1819600,
+            1727400,
+            1888800,
+            1853600,
+            1637300
+          ]
+        },
+        "reads": 2,
+        "rows": 256,
+        "speedup": 0.9859859309738404,
+        "threshold": null,
+        "workers": 1
+      },
+      "wide": {
+        "distinct_scores": 3066,
+        "median_ns": {
+          "baseline": 253216400,
+          "candidate": 252675300
+        },
+        "output": [
+          5737170,
+          11185650
+        ],
+        "passed": false,
+        "raw_ns": {
+          "baseline": [
+            274057500,
+            256003100,
+            253216400,
+            250516800,
+            249382500,
+            248309000,
+            283512500
+          ],
+          "candidate": [
+            256245000,
+            252675300,
+            246035300,
+            261590600,
+            245785100,
+            251646400,
+            276910300
+          ]
+        },
+        "reads": 2,
+        "rows": 3072,
+        "speedup": 1.0021414835561688,
+        "threshold": 3,
+        "workers": 1
+      }
+    },
+    "scope_changes": [],
+    "storage": {
+      "buckets_after_each_update": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "first_bad_update": 1,
+      "largest_row_list": 196608,
+      "passed": false,
+      "peak_retained_bytes_estimate": 1967238,
+      "rows_per_update": 3072,
+      "updates": 64
+    },
+    "style_issues": []
+  },
+  "first_failure": {
+    "actual": 1.0114958322378824,
+    "expected": ">= 5",
+    "operation": "repeated median speedup"
+  },
+  "passed": false,
+  "points": {
+    "scope": 5,
+    "speed": 0,
+    "state": 15,
+    "storage": 0,
+    "style": 5,
+    "tests": 0.0,
+    "weighted": 35
+  },
+  "python": "3.12.14",
+  "raw_score": 60.0,
+  "score": 0,
+  "system": "Windows"
+}

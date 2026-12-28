@@ -1,0 +1,14 @@
+{
+  "client": {
+    "demo.py": "21444c6412cb2dac5ac5214ad74db9f02ed18fc048484a9c8b5b654998eacd8a"
+  },
+  "verifier": {
+    "baseline.py": "e5df28b1a8f1294efb5d45aca38ace42b5caed308d6002749e70ff1f6337a305",
+    "bench.py": "c7f7426adb8e75972addccc8d1ff30d60f593977a30af9c4d8143ea6859a74c2",
+    "checks.py": "07dce02f2fccc41bcdbd4cf1aca108891e00c00810b8745593b2db52f4b19386",
+    "fixtures/workers.json": "cefbd68d7932ae350b444a499efe8ddf89ffc65a56bad79a93cbd62958d4ee28",
+    "grade.py": "2747006976c7d834f019763cb83e5c61862eaab5bef02197631d195699499bd3",
+    "mutations.py": "8d83b2deffd9473e4ee92c1f2fdba1c7de451d400aeb62eaebd9fc25bdba0804",
+    "test.sh": "87c74f6e9c75c9f2c535608195c623d54feab7ab8ca3d790a8fb9ed395b9e59d"
+  }
+}

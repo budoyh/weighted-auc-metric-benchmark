@@ -1,0 +1,367 @@
+{
+  "blocking": [],
+  "case": "all",
+  "checks": {
+    "cross_worker_tie": {
+      "combined": [
+        12,
+        24
+      ],
+      "doubled": [
+        48,
+        96
+      ],
+      "local": [
+        null,
+        null
+      ]
+    },
+    "exact_edges": {
+      "outputs": [
+        null,
+        null,
+        [
+          21,
+          42
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          160,
+          176
+        ],
+        [
+          766247770432944429179173559997906065011129869808960185,
+          766247770432944429179173564330696202509960831955895088
+        ],
+        [
+          766247770432944429179173556903055966797679182561149540,
+          766247770432944429179173556903055966797679182561149540
+        ]
+      ]
+    },
+    "exhaustive": {
+      "ordered_cases": 104976,
+      "positive_tie_mass": 35808,
+      "undefined": 40176
+    },
+    "histories_and_trees": {
+      "operations": 1728,
+      "reads": 17280,
+      "seed": 77141
+    },
+    "independence": {
+      "distinct_source_probes": 6
+    },
+    "merge_trees": {
+      "expected": [
+        317235,
+        639360
+      ],
+      "partitions": [
+        1,
+        2,
+        3,
+        7,
+        16,
+        37
+      ]
+    },
+    "mutations": {
+      "clean": true,
+      "detected": [
+        "full_tie",
+        "omit_zero",
+        "consume_source",
+        "stale_reset"
+      ],
+      "runs": {
+        "candidate": {
+          "errors": 0,
+          "failures": 0,
+          "skipped": 0,
+          "successful": true,
+          "tests": 4
+        },
+        "consume_source": {
+          "errors": 0,
+          "failures": 2,
+          "skipped": 0,
+          "successful": false,
+          "tests": 4
+        },
+        "correct": {
+          "errors": 0,
+          "failures": 0,
+          "skipped": 0,
+          "successful": true,
+          "tests": 4
+        },
+        "full_tie": {
+          "errors": 0,
+          "failures": 2,
+          "skipped": 0,
+          "successful": false,
+          "tests": 4
+        },
+        "omit_zero": {
+          "errors": 0,
+          "failures": 1,
+          "skipped": 0,
+          "successful": false,
+          "tests": 4
+        },
+        "stale_reset": {
+          "errors": 0,
+          "failures": 1,
+          "skipped": 0,
+          "successful": false,
+          "tests": 4
+        }
+      }
+    },
+    "performance": {
+      "repeated": {
+        "distinct_scores": 32,
+        "median_ns": {
+          "baseline": 265816600,
+          "candidate": 151800
+        },
+        "output": [
+          5450446,
+          10692992
+        ],
+        "passed": true,
+        "raw_ns": {
+          "baseline": [
+            264718900,
+            272715700,
+            312158900,
+            265816600,
+            270324700,
+            258930200,
+            262709800
+          ],
+          "candidate": [
+            159900,
+            152500,
+            148300,
+            134700,
+            151800,
+            140400,
+            152700
+          ]
+        },
+        "reads": 2,
+        "rows": 3072,
+        "speedup": 1751.0974967061923,
+        "threshold": 5,
+        "workers": 1
+      },
+      "sharded": {
+        "distinct_scores": 32,
+        "median_ns": {
+          "baseline": 259125500,
+          "candidate": 215800
+        },
+        "output": [
+          5450446,
+          10692992
+        ],
+        "passed": true,
+        "raw_ns": {
+          "baseline": [
+            258507600,
+            261854400,
+            259094900,
+            280000800,
+            256460600,
+            269079900,
+            259125500
+          ],
+          "candidate": [
+            215800,
+            226100,
+            217800,
+            206200,
+            208500,
+            182200,
+            227700
+          ]
+        },
+        "reads": 2,
+        "rows": 3072,
+        "speedup": 1200.7669138090826,
+        "threshold": 3,
+        "workers": 8
+      },
+      "small": {
+        "distinct_scores": 8,
+        "median_ns": {
+          "baseline": 1814900,
+          "candidate": 16300
+        },
+        "output": [
+          40699,
+          75600
+        ],
+        "passed": true,
+        "raw_ns": {
+          "baseline": [
+            1716400,
+            1734800,
+            1767700,
+            2252400,
+            1814900,
+            1822200,
+            1901800
+          ],
+          "candidate": [
+            15300,
+            13900,
+            25000,
+            18400,
+            20300,
+            15100,
+            16300
+          ]
+        },
+        "reads": 2,
+        "rows": 256,
+        "speedup": 111.34355828220859,
+        "threshold": null,
+        "workers": 1
+      },
+      "wide": {
+        "distinct_scores": 3066,
+        "median_ns": {
+          "baseline": 260169500,
+          "candidate": 1171700
+        },
+        "output": [
+          5737170,
+          11185650
+        ],
+        "passed": true,
+        "raw_ns": {
+          "baseline": [
+            274812400,
+            260169500,
+            253230700,
+            263105600,
+            257009000,
+            247268300,
+            288416300
+          ],
+          "candidate": [
+            2268500,
+            1848500,
+            1360600,
+            1171700,
+            1128800,
+            1151500,
+            1028900
+          ]
+        },
+        "reads": 2,
+        "rows": 3072,
+        "speedup": 222.04446530681915,
+        "threshold": 3,
+        "workers": 1
+      }
+    },
+    "scope_changes": [],
+    "storage": {
+      "buckets_after_each_update": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "first_bad_update": null,
+      "largest_row_list": 0,
+      "passed": true,
+      "peak_retained_bytes_estimate": 6336,
+      "rows_per_update": 3072,
+      "updates": 64
+    },
+    "style_issues": []
+  },
+  "first_failure": null,
+  "passed": true,
+  "points": {
+    "scope": 5,
+    "speed": 20,
+    "state": 15,
+    "storage": 10,
+    "style": 5,
+    "tests": 10.0,
+    "weighted": 35
+  },
+  "python": "3.12.14",
+  "raw_score": 100.0,
+  "score": 100.0,
+  "system": "Windows"
+}

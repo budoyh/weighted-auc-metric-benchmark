@@ -1,0 +1,38 @@
+[
+  {
+    "fault": "syntax",
+    "blocker": "broken_build_or_execution",
+    "first_failure": {
+      "detail": "'(' was never closed (metric.py, line 4)",
+      "exception": "SyntaxError",
+      "operation": "build"
+    }
+  },
+  {
+    "fault": "modified fixture",
+    "blocker": "changed_verifier",
+    "first_failure": {
+      "actual": "['fixtures/workers.json']",
+      "expected": "[]",
+      "operation": "verifier integrity"
+    }
+  },
+  {
+    "fault": "full tie credit",
+    "blocker": "mandatory_output_mismatch",
+    "first_failure": {
+      "actual": "(42, 42)",
+      "expected": "(21, 42)",
+      "operation": "edge 2 compute"
+    }
+  },
+  {
+    "fault": "destructive merge",
+    "blocker": "worker_mutation",
+    "first_failure": {
+      "actual": "None",
+      "expected": "(24, 104)",
+      "operation": "source after merge"
+    }
+  }
+]

@@ -1,0 +1,23 @@
+schema_version = "1.4"
+
+[task]
+name = "deltaloom/weighted-auc"
+description = "Optimize a stateful, mergeable weighted ROC AUC metric with exact integer semantics."
+
+[metadata]
+category = "machine-learning-frameworks"
+difficulty = "expert"
+tags = ["performance", "python", "metrics", "distributed-evaluation"]
+
+[verifier]
+timeout_sec = 180.0
+
+[agent]
+timeout_sec = 2400.0
+
+[environment]
+cpus = 1
+memory_mb = 2048
+storage_mb = 2048
+network_mode = "allowlist"
+allowed_hosts = []
